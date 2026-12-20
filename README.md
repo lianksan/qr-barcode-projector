@@ -2,6 +2,8 @@
 
 Free QR code and barcode generator. No ads, no login, no server: everything runs in the browser.
 
+[![QR & Barcode Projector with a QR code for a Buy Me a Coffee link](other/screenshot.jpg)](https://lianksan.github.io/qr-barcode-projector/)
+
 - Patterns: squares, dots, dots joined into horizontal lines, dots joined into vertical lines
 - corner markers (the three big corner squares) as square, rounded or circle
 - Barcode mode (switch in the title): Code 128, GS1-128, Code 39, ITF-14, EAN-13, EAN-8, UPC-A, UPC-E; proportions from 1:1 to 4:1, with or without the text under the bars. The field takes only the characters and the length of the format, zeros and the check digit are added, and the line under the field shows what is in the code
@@ -27,7 +29,7 @@ Then open <http://localhost:8000>.
 | `index.html` | Markup |
 | `styles.css` | Styles |
 | `script.js` | App logic: QR build, SVG, canvas, EPS and PDF renderers, UI |
-| `other/` | Icons, the preview for social networks (`preview.jpg`, its full address is in `index.html`) and the projector scene: the wall and the things on it |
+| `other/` | Icons, the preview for social networks (`preview.jpg`, its full address is in `index.html`), the screenshot in this README (`screenshot.jpg`) and the projector scene: the wall and the things on it |
 | `vendor/jsbarcode.min.js` | [JsBarcode](https://github.com/lindell/JsBarcode) 3.12.3 (MIT), used only to encode bars |
 | `fonts/` | Inter variable font (latin, cyrillic), SIL OFL 1.1 |
 | `vendor/qrcode.js` | [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) 1.4.4 (MIT), vendored so the app works offline |
